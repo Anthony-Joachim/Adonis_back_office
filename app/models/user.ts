@@ -32,6 +32,9 @@ export default class User extends compose(BaseModel, AuthFinder) {
   @column()
   declare is_activated: boolean
 
+  @column()
+  declare role: 'admin' | 'user' // Nouveau champ pour les rôles
+
   @column.dateTime({ autoCreate: true })
   declare createdAt: DateTime
 
